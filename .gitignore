@@ -7,3 +7,5 @@ main.exe
 build/
 traces/*.trace
 matmul
+traces/
+test_trace
